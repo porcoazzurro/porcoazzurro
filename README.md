@@ -41,12 +41,14 @@ and occasionally understanding things.
 **How I like to work**
 
 ```mermaid
-flowchart LR
+flowchart TD
     Q["Question"] --> H["Hypothesis"]
     H --> E["Experiment"]
     E --> R["Evidence"]
     R -->|Revise| H
     R -->|Explain| D["Document"]
+    classDef azzurro fill:#11394b,stroke:#67b7cf,color:#e5eff4
+    class Q,H,E,R,D azzurro
 ```
 
 **Questions I care about when building something:**
