@@ -1,10 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/isola-night.webp">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/isola-day.webp">
-  <img alt="Isola Azzurra — a quiet island workshop, with a laptop conjured from the sea" src="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/isola-day.webp" width="100%">
-</picture>
+<img src="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/azzurro-express.gif" alt="An animated azure train crossing an ocean viaduct beneath a vast sky, with passing waves and gulls." width="100%">
+
+*Il Treno Azzurro — the journey is the destination.*
 
 # Porco Azzurro
 
@@ -17,7 +15,6 @@ and occasionally understanding things.
 
 [Workshop](#the-workshop) · [Island](#the-island) · [Public repositories](https://github.com/porcoazzurro?tab=repositories)
 
-<img src="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/island-console.gif" alt="Island console: porco@isola runs whoami. A work in progress." width="100%">
 
 </div>
 
@@ -37,6 +34,8 @@ and occasionally understanding things.
 <summary><b>Open the engineering logbook</b></summary>
 
 <br>
+
+<img src="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/island-console.gif" alt="Island console: porco@isola runs whoami. A work in progress." width="100%">
 
 **How I like to work**
 
@@ -64,6 +63,12 @@ I value clear architecture, meaningful tests, reproducible experiments, and hone
 </details>
 
 ## The island
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/isola-night.webp">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/isola-day.webp">
+  <img alt="Isola Azzurra — a quiet island workshop, with a laptop conjured from the sea" src="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/isola-day.webp" width="100%">
+</picture>
 
 This is a place for experiments and ideas. Some projects are serious; others exist because I wanted to find out what would happen. Most of the work is still private.
 
