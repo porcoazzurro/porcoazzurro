@@ -74,14 +74,33 @@ This is a place for experiments and ideas. Some projects are serious; others exi
 
 Not everything needs to become a product. Not everything needs to be optimized. Some things are worth doing simply because I want to understand how they work.
 
+### A message in a bottle
+
+<img src="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/bottle.gif" width="300" alt="A little glass bottle carrying a rolled-up note, bobbing in the blue sea.">
+
 <details>
-<summary><i>A message in a bottle</i></summary>
+<summary><b>Uncork the bottle</b></summary>
 
 <br>
 
-If you found this little island by chance, welcome.
+The note is a little waterlogged. Only seven numbers remain.
 
-There is no grand mission here. Just curiosity, a little stubbornness, a considerable amount of unfinished work, and a good view of the sea.
+```text
+12 · 9 · 2 · 5 · 18 · 20 · 1
+```
+
+Every letter has its place.
+
+<details>
+<summary>Decipher the message</summary>
+
+<br>
+
+**LIBERTÀ** — Freedom.
+
+There is no destination marked on this ticket. Keep exploring.
+
+</details>
 
 </details>
 
