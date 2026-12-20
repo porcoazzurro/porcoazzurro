@@ -15,6 +15,10 @@ A programmer, a curious mind, and a pig with an unreasonable love for the color 
 Somewhere on an imaginary island, writing code, making mistakes,<br>
 and occasionally understanding things.
 
+[Workshop](#the-workshop) · [Island](#the-island) · [Public repositories](https://github.com/porcoazzurro?tab=repositories)
+
+<img src="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/island-console.gif" alt="Island console: porco@isola runs whoami. A work in progress." width="100%">
+
 </div>
 
 ---
@@ -33,6 +37,17 @@ and occasionally understanding things.
 <summary><b>Open the engineering logbook</b></summary>
 
 <br>
+
+**How I like to work**
+
+```mermaid
+flowchart LR
+    Q["Question"] --> H["Hypothesis"]
+    H --> E["Experiment"]
+    E --> R["Evidence"]
+    R -->|Revise| H
+    R -->|Explain| D["Document"]
+```
 
 **Questions I care about when building something:**
 
