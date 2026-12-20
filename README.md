@@ -1,16 +1,29 @@
-## Hi there 👋
+# Porco Azzurro
 
-<!--
-**porcoazzurro/porcoazzurro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*Un porco in cerca di libertà.*
 
-Here are some ideas to get you started:
+A programmer, a curious mind, and a pig
+with an unreasonable love for the color blue.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Somewhere on an imaginary island,
+writing code, making mistakes,
+and occasionally understanding things.
+
+## The workshop
+
+- Algorithmic problem solving
+- Software engineering
+- Artificial intelligence
+- Automation
+- Experiments driven by curiosity
+
+## Philosophy
+
+Not everything needs to become a product.
+Not everything needs to be optimized.
+Some things are worth doing simply because
+I want to understand how they work.
+
+---
+
+*Lost in code. Found at sea.*
