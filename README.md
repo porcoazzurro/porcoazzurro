@@ -1,29 +1,76 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/isola-night.webp">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/isola-day.webp">
+  <img alt="Isola Azzurra — a quiet island workshop, with a laptop conjured from the sea" src="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/isola-day.webp" width="100%">
+</picture>
+
 # Porco Azzurro
 
 *Un porco in cerca di libertà.*
 
-A programmer, a curious mind, and a pig
-with an unreasonable love for the color blue.
+A programmer, a curious mind, and a pig with an unreasonable love for the color blue.
 
-Somewhere on an imaginary island,
-writing code, making mistakes,
+Somewhere on an imaginary island, writing code, making mistakes,<br>
 and occasionally understanding things.
 
-## The workshop
-
-- Algorithmic problem solving
-- Software engineering
-- Artificial intelligence
-- Automation
-- Experiments driven by curiosity
-
-## Philosophy
-
-Not everything needs to become a product.
-Not everything needs to be optimized.
-Some things are worth doing simply because
-I want to understand how they work.
+</div>
 
 ---
 
-*Lost in code. Found at sea.*
+## The workshop
+
+| What I explore | What interests me |
+| :--- | :--- |
+| **Algorithms** | The elegant solution behind a difficult problem |
+| **Software engineering** | Systems that are understandable, reliable, and maintainable |
+| **Artificial intelligence** | How machines learn, reason, and help us build things |
+| **Automation** | Removing repetition, not curiosity |
+| **Creative computing** | The intersection of code, art, games, and imagination |
+
+<details>
+<summary><b>Open the engineering logbook</b></summary>
+
+<br>
+
+**Questions I care about when building something:**
+
+- Do I understand the problem, or am I just writing code?
+- Can someone else reproduce the result?
+- Can I explain a decision without hiding behind jargon?
+- What happens when the system fails?
+- What can be simpler?
+
+I value clear architecture, meaningful tests, reproducible experiments, and honest documentation. The work matters more than the claim.
+
+</details>
+
+## The island
+
+This is a place for experiments and ideas. Some projects are serious; others exist because I wanted to find out what would happen. Most of the work is still private.
+
+Not everything needs to become a product. Not everything needs to be optimized. Some things are worth doing simply because I want to understand how they work.
+
+<details>
+<summary><i>A message in a bottle</i></summary>
+
+<br>
+
+If you found this little island by chance, welcome.
+
+There is no grand mission here. Just curiosity, a little stubbornness, a considerable amount of unfinished work, and a good view of the sea.
+
+</details>
+
+---
+
+<div align="center">
+
+*Lontano dal mondo, vicino a me stesso.*
+
+Far from the world, closer to myself.
+
+**Lost in code. Found at sea.**
+
+</div>
