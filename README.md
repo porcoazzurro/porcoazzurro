@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/profile-terminal.png" alt="Azzurro public terminal: original ASCII pig portrait, programmer, imaginary island, algorithms, AI and systems; public repository snapshot." width="100%">
+<img src="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/profile-terminal-v2.png" alt="Azzurro public terminal: ASCII pig portrait and public GitHub handle @porcoazzurro, programmer, fictional island, algorithms and AI; dated public repository snapshot." width="100%">
 
 # Porco Azzurro
 
@@ -69,9 +69,9 @@ I value clear architecture, meaningful tests, reproducible experiments, and hone
 ## The island
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/isola-night.webp">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/isola-day.webp">
-  <img alt="Isola Azzurra — a quiet island workshop, with a laptop conjured from the sea" src="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/isola-day.webp" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/isola-pixel-night.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/isola-pixel-day.png">
+  <img alt="Pixel-art Isola Azzurra: blue-roof workshop, turquoise sea, a glowing laptop and a little boat" src="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/isola-pixel-day.png" width="100%">
 </picture>
 
 This is a place for experiments and ideas. Some projects are serious; others exist because I wanted to find out what would happen. Most of the work is still private.

@@ -7,7 +7,7 @@ import math
 from PIL import Image, ImageDraw, ImageFont
 
 OUT = Path(__file__).resolve().parent
-W, H = 1180, 438
+W, H = 900, 390
 BG = "#071a29"
 INK = "#d6edf3"
 MUTED = "#83adbc"
@@ -69,65 +69,44 @@ def portrait():
     return im
 
 def draw_ascii(d, x, y):
-    # The portrait is drawn as actual character cells, not embedded raster art.
     chars = " .:-=+*#%@"
-    cols, rows = 49, 30
+    cols, rows = 38, 28
     pixels = portrait().resize((cols, rows), Image.Resampling.LANCZOS)
-    f=font(14)
+    f=font(13)
     for row in range(rows):
         for col in range(cols):
             r,g,b=pixels.getpixel((col,row))
-            # luminance-derived density plus a color-aware cyan palette.
             lum=(.2126*r+.7152*g+.0722*b)/255
             k=round(max(0,min(1,(lum-.09)/.78))*9)
             if k<=0:
-                if (row*13+col*17)%19==0:
-                    d.text((x+col*8.3,y+row*10.7),".",font=f,fill="#254353")
                 continue
-            glyph=chars[k]
-            if k==1: color="#3e6b7c"
-            elif k==2: color="#508b9d"
-            elif k in (3,4): color="#57adc4"
-            elif k in (5,6): color="#79cada"
-            elif k in (7,8): color="#a7eced"
-            else: color="#edf7ed"
-            d.text((x+col*8.3,y+row*10.7),glyph,font=f,fill=color)
+            color=("#3e6b7c" if k==1 else "#508b9d" if k==2 else
+                   "#57adc4" if k<=4 else "#79cada" if k<=6 else
+                   "#a7eced" if k<=8 else "#edf7ed")
+            d.text((x+col*8.0,y+row*10.1),chars[k],font=f,fill=color)
 
 def render(args):
     im=Image.new("RGB",(W,H),BG);d=ImageDraw.Draw(im)
-    # Azure terminal frame with deliberately asymmetric panel grid.
-    d.rounded_rectangle((2,2,W-3,H-3),radius=14,fill=BG,outline=EDGE,width=2)
-    d.rounded_rectangle((3,3,W-4,48),radius=12,fill="#102f42")
+    d.rounded_rectangle((2,2,W-3,H-3),radius=12,fill=BG,outline=EDGE,width=2)
+    d.rounded_rectangle((3,3,W-4,48),radius=10,fill="#102f42")
     d.rectangle((3,34,W-4,48),fill="#102f42")
     d.line((18,48,W-20,48),fill=EDGE,width=1)
     for i,c in enumerate(["#5c8598","#528fa3","#72d9e6"]):
-        x=25+20*i;d.ellipse((x,19,x+10,29),fill=c)
-    d.text((93,15),"porco@isola:~$ profile --public",font=font(19,True),fill=CYAN)
-    text="ISOLA AZZURRA"
-    d.text((W-26-d.textlength(text,font=font(17)),17),text,font=font(17),fill=MUTED)
-    d.line((462,68,462,415),fill="#305568",width=1)
-    draw_ascii(d,26,68)
-    d.text((26,391),"AZZURRO / ASCII PORTRAIT",font=font(15),fill=MUTED)
-    x=488
-    d.text((x,69),"PORCO AZZURRO",font=font(34,True),fill=INK)
-    d.text((x,113),"Un porco in cerca di libertà.",font=font(19),fill=CYAN)
-    fields=[
-        ("Handle","@porcoazzurro"),
-        ("Role","Programmer"),
-        ("Home","Isola Azzurra (fictional)"),
-        ("Explores","Algorithms · AI · systems"),
-    ]
-    for i,(k,v) in enumerate(fields):
-        y=156+i*32
-        d.text((x,y),k,font=font(20,True),fill=CYAN)
-        d.text((x+146,y),v,font=font(20),fill=INK)
-    d.line((x,290,W-26,290),fill="#305568",width=1)
-    d.text((x,303),"PUBLIC GITHUB SNAPSHOT",font=font(15,True),fill=MUTED)
-    d.text((x,332),f"Repositories: {args.public_repos}",font=font(20),fill=INK)
-    d.text((x+290,332),f"Original: {args.public_repos-args.public_forks}  /  Forked: {args.public_forks}",font=font(20),fill=INK)
-    d.text((x,362),args.snapshot,font=font(15),fill=MUTED)
-    d.text((x,394),"$ echo 'Lost in code. Found at sea.'",font=font(19,True),fill=CYAN)
-    im.save(OUT/"profile-terminal.png",optimize=True)
+        x=22+20*i;d.ellipse((x,19,x+10,29),fill=c)
+    d.text((87,12),"porco@isola:~$ whoami",font=font(23,True),fill=CYAN)
+    d.line((344,66,344,365),fill="#305568")
+    draw_ascii(d,20,65)
+    d.text((20,348),"ASCII / AZZURRO",font=font(17),fill=MUTED)
+    x=367
+    d.text((x,67),"@porcoazzurro",font=font(35,True),fill=INK)
+    for y,k,v in [(124,"Role","Programmer"),(164,"Home","Isola Azzurra"),(204,"Focus","Algorithms · AI")]:
+        d.text((x,y),k,font=font(24,True),fill=CYAN)
+        d.text((x+103,y),v,font=font(24),fill=INK)
+    d.line((x,247,W-25,247),fill="#305568")
+    d.text((x,258),f"{args.public_repos} public repositories",font=font(25,True),fill=INK)
+    d.text((x,293),f"{args.public_repos-args.public_forks} original · {args.public_forks} forked",font=font(22),fill=CYAN)
+    d.text((x,330),args.snapshot,font=font(18),fill=MUTED)
+    im.save(OUT/"profile-terminal-v2.png",optimize=True)
 
 if __name__=="__main__":
     p=argparse.ArgumentParser()
