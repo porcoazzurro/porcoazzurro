@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/azzurro-express.gif" alt="An animated azure train crossing an ocean viaduct beneath a vast sky, with passing waves and gulls." width="100%">
-
-*Il Treno Azzurro — the journey is the destination.*
+<img src="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/profile-terminal.png" alt="Azzurro public terminal: original ASCII pig portrait, programmer, imaginary island, algorithms, AI and systems; public repository snapshot." width="100%">
 
 # Porco Azzurro
 
@@ -13,7 +11,7 @@ A programmer, a curious mind, and a pig with an unreasonable love for the color 
 Somewhere on an imaginary island, writing code, making mistakes,<br>
 and occasionally understanding things.
 
-[Workshop](#the-workshop) · [Island](#the-island) · [Public repositories](https://github.com/porcoazzurro?tab=repositories)
+[Workshop](#the-workshop) · [Journey](#the-journey) · [Island](#the-island) · [Public repositories](https://github.com/porcoazzurro?tab=repositories)
 
 
 </div>
@@ -61,6 +59,12 @@ flowchart TD
 I value clear architecture, meaningful tests, reproducible experiments, and honest documentation. The work matters more than the claim.
 
 </details>
+
+## The journey
+
+<img src="https://raw.githubusercontent.com/porcoazzurro/porcoazzurro/main/assets/azzurro-express.gif" alt="An animated azure train crossing an ocean viaduct beneath a vast sky, with passing waves and gulls." width="100%">
+
+*Il Treno Azzurro — the journey is the destination.*
 
 ## The island
 
